@@ -1,21 +1,11 @@
 import { http, createConfig } from 'wagmi'
 import { base, baseSepolia } from 'wagmi/chains'
-import { injected } from 'wagmi/connectors'
+import { farcasterMiniApp } from '@farcaster/miniapp-wagmi-connector'
 import sdk from '@farcaster/frame-sdk'
 
 export const config = createConfig({
   chains: [base, baseSepolia],
-  connectors: [
-    injected({
-      target() {
-        return {
-          id: 'farcaster',
-          name: 'Farcaster Wallet',
-          provider: typeof window !== 'undefined' ? window.ethereum : undefined,
-        }
-      },
-    }),
-  ],
+  connectors: [farcasterMiniApp()],
   transports: {
     [base.id]: http(),
     [baseSepolia.id]: http(),

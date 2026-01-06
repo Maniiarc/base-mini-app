@@ -1,16 +1,18 @@
 {
-  "accountAssociation": {
-    "header": "eyJmaWQiOjEsInR5cGUiOiJjdXN0b2R5Iiwia2V5IjoiMHgwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwIn0",
-    "payload": "eyJkb21haW4iOiJleGFtcGxlLmNvbSJ9",
-    "signature": "MHg..."
-  },
   "frame": {
-    "version": "1",
     "name": "Base Survivor",
-    "iconUrl": "https://your-app.vercel.app/icon.png",
-    "splashImageUrl": "https://your-app.vercel.app/splash.png",
-    "splashBackgroundColor": "#0052FF",
-    "homeUrl": "https://your-app.vercel.app",
-    "webhookUrl": "https://your-app.vercel.app/webhook"
+    "homeUrl": "https://base-survivor-miniapp.vercel.app/",
+    "iconUrl": "https://base-survivor-miniapp.vercel.app/icon.svg",
+    "version": "1",
+    "subtitle": "Miniapp",
+    "description": "An elimination-style on-chain game built on Base where players compete in timed survival rounds based on ETH price movements.",
+    "splashImageUrl": "https://base-survivor-miniapp.vercel.app/splash.svg",
+    "primaryCategory": "games",
+    "splashBackgroundColor": "#0052FF"
+  },
+  "accountAssociation": {
+    "header": "eyJmaWQiOjMwMzk1NywidHlwZSI6ImN1c3RvZHkiLCJrZXkiOiIweDc2OTZiYzVEMTIyOTBDYzRBYTc3Mjc4QzRkYmRlMjJDMzMyRTRFNTMifQ",
+    "payload": "eyJkb21haW4iOiJiYXNlLXN1cnZpdm9yLW1pbmlhcHAudmVyY2VsLmFwcCJ9",
+    "signature": "Ypb3EfNRiR3jc+yiLZYTdTgAnsZ/Ga2YqFovi6koS0R50+EWwkfPKm0qlWdK0kE2XJQ5epNZ3rfqIY81a2zKQBs="
   }
 }

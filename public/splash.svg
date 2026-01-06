@@ -1,0 +1,30 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="splashGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0052FF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#000000;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#splashGrad)"/>
+  
+  <!-- Title -->
+  <text x="600" y="200" font-family="Arial, sans-serif" font-size="96" 
+        font-weight="bold" fill="white" text-anchor="middle">⚡ BASE SURVIVOR</text>
+  
+  <!-- Subtitle -->
+  <text x="600" y="280" font-family="Arial, sans-serif" font-size="36" 
+        fill="#00D4FF" text-anchor="middle">Elimination Game on Base</text>
+  
+  <!-- Description -->
+  <text x="600" y="360" font-family="Arial, sans-serif" font-size="28" 
+        fill="#B0B0B0" text-anchor="middle">Predict ETH price movements</text>
+  <text x="600" y="400" font-family="Arial, sans-serif" font-size="28" 
+        fill="#B0B0B0" text-anchor="middle">Survive eliminations • Win the prize pool</text>
+  
+  <!-- CTA -->
+  <rect x="450" y="460" width="300" height="80" rx="40" fill="#00D4FF"/>
+  <text x="600" y="510" font-family="Arial, sans-serif" font-size="32" 
+        font-weight="bold" fill="#0052FF" text-anchor="middle">PLAY NOW</text>
+</svg>
