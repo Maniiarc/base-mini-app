@@ -33,3 +33,13 @@ artifacts
 typechain-types
 .vercel
 .env*.local
+.env.example
+scripts
+contracts
+.hardhat
+scripts
+farcaster.json
+check-hosted.cjs
+check-farcaster.cjs
+hardhat.config.js
+vercel.json
